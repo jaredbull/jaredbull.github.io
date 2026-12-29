@@ -11,6 +11,7 @@ I am currently a PhD candidate at Johns Hopkins University, working with Elena M
 
 ## Research
 ======
+
 I am mostly interested in studying the variability within colder brown dwarfs (T/Y transition), far less extensively studied compared to hotter L/T transition dwarfs prior to the launch of JWST. Through time-resolved spectroscopy, I aim to understand what mechanisms drive their observed variability and reconstruct a three-dimensional view of their atmospheric structure. In the long-term, I hope to expand our understanding of how clouds, temperature fluctuations, and chemistry drive variability within brown dwarfs across the entire spectral sequence.
 
 ### Pressure-dependent Weather on Ross 458c
