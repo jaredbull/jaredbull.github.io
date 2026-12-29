@@ -18,7 +18,7 @@ I am mostly interested in studying the variability within colder brown dwarfs (T
 <div style="display: flex; flex-wrap: wrap; gap: 1.5em; align-items: flex-start;">
 
   <div style="flex: 1 1 250px;">
-    <img src="{{ site.baseurl }}/images/my-figure.png" alt="Plot of light curves from Ross 458c." style="width: 100%;">
+    <img src="{{ site.baseurl }}/images/lc_stack.png" alt="Plot of light curves from Ross 458c." style="width: 100%;">
   </div>
 
   <div style="flex: 2 1 300px;" markdown="1">
