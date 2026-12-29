@@ -27,7 +27,8 @@ main:
     url: /science-journalism/
     
   - title: "CV"
-    url: /cv/
+    # url: /cv/
+    url: /files/Jared_Bull_CV.pdf
     
   # - title: "Guide"
   #   url: /markdown/
