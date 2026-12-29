@@ -5,7 +5,7 @@ permalink: /science-journalism/
 author_profile: true
 ---
 
-I believe that in addition to research output, the ability to effectively communicate science to the general public is an important skill to have as a scientist. To strengthen this skill, I write for [Astrobites](https://astrobites.org), a graduate-student-run site that summarizes recent astronomy research for undergraduates. I also find this to be a satisfying medium for sharing science that I find interesting to a wider audience. Here are some of my articles:
+I believe that in addition to research output, the ability to effectively communicate science to the general public is an important skill to have as a scientist. To strengthen this skill, I write for [Astrobites](https://astrobites.org), a graduate-student-run site that summarizes recent astronomy research for undergraduates. I also find this to be an effective medium for sharing science that I find interesting to a wider audience. Here are some of my articles:
 
 {% assign bites = site.data.astrobites | sort: "date" | reverse %}
 {% for bite in bites %}
