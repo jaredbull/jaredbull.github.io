@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "Jared Bull"
+title: "Hi There!"
 author_profile: true
 redirect_from: 
   - /about/
