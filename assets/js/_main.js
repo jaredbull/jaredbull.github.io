@@ -31,7 +31,7 @@ function setTheme(theme) {
   const use_theme = theme || determineComputedTheme();
 
   if (use_theme === "dark") {
-    $("html").attr("data-theme", "dark");
+    $("html").attr("data-theme", "light");
     $("#theme-icon").removeClass("fa-sun").addClass("fa-moon");
   } else if (use_theme === "light") {
     $("html").removeAttr("data-theme");
