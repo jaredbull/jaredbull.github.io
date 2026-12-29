@@ -15,4 +15,16 @@ I am mostly interested in studying the variability within colder brown dwarfs (T
 
 ## Pressure-dependent Weather on Ross 458c
 
+<div style="display: flex; flex-wrap: wrap; gap: 1.5em; align-items: flex-start;">
+
+  <div style="flex: 1 1 250px;">
+    <img src="{{ site.baseurl }}/images/my-figure.png" alt="Plot of light curves from Ross 458c." style="width: 100%;">
+  </div>
+
+  <div style="flex: 2 1 300px;" markdown="1">
+
 I led a study on the planetary-mass companion Ross 458c, a late-T dwarf previously known to exhibit variability. I took data from the GO 5226 program (PI: Manjavacas), which obtained continuous time-resolved spectroscopy using NIRSpec/PRISM across ~16 hours. I tracked how the variability morphology changed across the entire wavelength coverage (0.8-5 microns), revealing how variability differed across pressure levels. From the measured relative variability strength across these wavelengths, we were also able to inferred the underlying mechanisms responsible for the observed variability, including clouds, temperature fluctuations, and changes in carbon chemistry.
+
+  </div>
+
+</div>
