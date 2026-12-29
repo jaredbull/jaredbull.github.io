@@ -3,8 +3,6 @@ layout: archive
 title: "Science Journalism"
 permalink: /science-journalism/
 author_profile: true
-<!-- redirect_from:
-  - /resume -->
 ---
 
 {% include base_path %}
